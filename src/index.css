@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+@theme {
+  --color-deep-royal-blue: #173B78;
+  --color-bright-blue: #3478F6;
+  --color-golden-yellow: #FFC857;
+  --color-on-golden-yellow: #17243B;
+  --color-soft-white: #F7F9FC;
+  --color-pure-white: #FFFFFF;
+  --color-dark-navy: #17243B;
+  --color-success-green: #20A66A;
+  --color-soft-red: #E85D5D;
+  --color-primary-95: #EDF0FF;
+  --color-primary-90: #D8E2FF;
+  --color-secondary-95: #EEF0FF;
+  --color-tertiary-95: #FFEFD6;
+  --color-tertiary-90: #FFDEA4;
+  --color-success-95: #C1FFD5;
+  --color-success-10: #002111;
+  --color-error-95: #FFEDEB;
+  --color-error-10: #410006;
+
+  --color-light-primary: #173B78;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #D8E2FF;
+  --color-light-on-primary-container: #001A43;
+  --color-light-secondary: #0058CC;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #D9E2FF;
+  --color-light-on-secondary-container: #001945;
+  --color-light-tertiary: #7B5800;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #FFEFD6;
+  --color-light-on-tertiary-container: #261900;
+  --color-light-surface: #F7F9FC;
+  --color-light-on-surface: #17243B;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #EDF0FF;
+  --color-light-surface-container: #E0E2EE;
+  --color-light-surface-container-high: #D7E2FF;
+  --color-light-on-surface-variant: #525F78;
+  --color-light-outline: #8491AD;
+  --color-light-outline-variant: #D7E2FF;
+  --color-light-success: #006D42;
+  --color-light-on-success: #FFFFFF;
+  --color-light-success-container: #C1FFD5;
+  --color-light-on-success-container: #002111;
+  --color-light-error: #AC3135;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFEDEB;
+  --color-light-on-error-container: #410006;
+
+  --font-display: "Manrope", system-ui, sans-serif;
+  --font-headline: "Manrope", system-ui, sans-serif;
+  --font-title: "Manrope", system-ui, sans-serif;
+  --font-body: "Manrope", system-ui, sans-serif;
+  --font-label: "Manrope", system-ui, sans-serif;
+  --font-mono: "Fira Code", ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-body);
+    background-color: var(--color-light-surface);
+    color: var(--color-light-on-surface);
+  }
+
+  button,
+  a,
+  input,
+  select {
+    transition-property: color, background-color, border-color, box-shadow, opacity, transform;
+    transition-duration: 140ms;
+    transition-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}

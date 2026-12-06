@@ -1,0 +1,6 @@
+{
+  "name": "SALONEpassQUESTION",
+  "description": "Sierra Leone BECE and WASSCE exam preparation app featuring past questions, dual English and Krio explanations, Krio video lessons, and Mobile Money subscriptions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,230 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Subscription &amp; Mobile Money — SALONEpassQUESTION</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="343f0acdb48abf4a===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-royal-blue': '#173B78',
+        'bright-blue': '#3478F6',
+        'golden-yellow': '#FFC857',
+        'on-golden-yellow': '#17243B',
+        'soft-white': '#F7F9FC',
+        'pure-white': '#FFFFFF',
+        'dark-navy': '#17243B',
+        'success-green': '#20A66A',
+        'soft-red': '#E85D5D',
+        'primary-95': '#EDF0FF',
+        'primary-90': '#D8E2FF',
+        'secondary-95': '#EEF0FF',
+        'tertiary-95': '#FFEFD6',
+        'tertiary-90': '#FFDEA4',
+        'success-95': '#C1FFD5',
+        'success-10': '#002111',
+        'error-95': '#FFEDEB',
+        'error-10': '#410006',
+        'light-primary': '#173B78',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#D8E2FF',
+        'light-on-primary-container': '#001A43',
+        'light-secondary': '#0058CC',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#D9E2FF',
+        'light-on-secondary-container': '#001945',
+        'light-tertiary': '#7B5800',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFEFD6',
+        'light-on-tertiary-container': '#261900',
+        'light-surface': '#F7F9FC',
+        'light-on-surface': '#17243B',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#EDF0FF',
+        'light-surface-container': '#E0E2EE',
+        'light-surface-container-high': '#D7E2FF',
+        'light-on-surface-variant': '#525F78',
+        'light-outline': '#8491AD',
+        'light-outline-variant': '#D7E2FF',
+        'light-success': '#006D42',
+        'light-on-success': '#FFFFFF',
+        'light-success-container': '#C1FFD5',
+        'light-on-success-container': '#002111',
+        'light-error': '#AC3135',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFEDEB',
+        'light-on-error-container': '#410006',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Manrope"', 'sans-serif'],
+        'headline': ['"Manrope"', 'sans-serif'],
+        'title': ['"Manrope"', 'sans-serif'],
+        'body': ['"Manrope"', 'sans-serif'],
+        'label': ['"Manrope"', 'sans-serif'],
+        'mono': ['"Fira Code"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.75px', fontWeight: '800' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '17px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Fira+Code:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body">
+  <div class="min-h-screen max-w-[390px] mx-auto px-page-margin py-gutter-lg flex flex-col gap-5">
+    <!-- Contextual Header -->
+    <header class="flex items-center gap-3">
+      <a href="../home-dashboard/HomeDashboard.html" aria-label="Go back" class="w-10 h-10 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface flex items-center justify-center shrink-0">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_back</span>
+      </a>
+      <div>
+        <h1 class="font-headline text-headline-md text-light-on-surface">Unlock Your Full Learning Potential.</h1>
+        <p class="font-body text-body-sm text-light-on-surface-variant">Pay easily with Orange Money or Africell Money</p>
+      </div>
+    </header>
+
+    <main class="flex flex-col gap-5">
+      <!-- Subscription Plans -->
+      <section aria-label="Subscription plans" class="flex flex-col gap-3">
+        <!-- Plan 3: Monthly Premium (Highlighted) -->
+        <article class="rounded-xl border-2 border-light-primary bg-light-surface-container-lowest p-4 shadow-sm flex flex-col gap-3">
+          <div class="flex items-start justify-between gap-2">
+            <div>
+              <span data-component-id="badge-warning" data-component-type="badge" data-component-variant="warning" role="status" class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-golden-yellow text-on-golden-yellow mb-1.5">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm">Most Popular</span>
+              </span>
+              <h2 class="font-headline text-title-lg text-light-on-surface">Monthly Premium</h2>
+            </div>
+            <div class="text-right">
+              <p class="font-headline text-headline-lg text-light-primary tabular-nums">Le 25</p>
+              <p class="font-body text-body-sm text-light-on-surface-variant">per month</p>
+            </div>
+          </div>
+          <ul class="flex flex-col gap-1.5 font-body text-body-sm text-light-on-surface">
+            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-[18px] text-light-success" aria-hidden="true">check_circle</span> Full access to BECE &amp; WASSCE past questions</li>
+            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-[18px] text-light-success" aria-hidden="true">check_circle</span> Full English &amp; Krio explanations + video lessons</li>
+            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-[18px] text-light-success" aria-hidden="true">check_circle</span> Mock exams, timetable &amp; advanced analytics</li>
+          </ul>
+        </article>
+
+        <!-- Plan 2: Daily Pass -->
+        <article class="rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-4 shadow-sm flex items-center justify-between gap-3">
+          <div>
+            <h2 class="font-title text-title-md text-light-on-surface">Daily Pass</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant">Full daily content, explanations &amp; Krio videos</p>
+          </div>
+          <div class="text-right shrink-0">
+            <p class="font-headline text-title-lg text-light-on-surface tabular-nums">Le 5</p>
+            <p class="font-body text-body-sm text-light-on-surface-variant">per day</p>
+          </div>
+        </article>
+
+        <!-- Plan 1: Free -->
+        <article class="rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-4 shadow-sm flex items-center justify-between gap-3">
+          <div>
+            <h2 class="font-title text-title-md text-light-on-surface">Free Plan</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant text-balance">5 questions/day • Limited explanations &amp; videos</p>
+          </div>
+          <div class="text-right shrink-0">
+            <p class="font-headline text-title-lg text-light-on-surface tabular-nums">Le 0</p>
+            <p class="font-body text-body-sm text-light-on-surface-variant">forever</p>
+          </div>
+        </article>
+      </section>
+
+      <!-- Mobile Money Payment Method -->
+      <section class="flex flex-col gap-2.5" aria-label="Payment method">
+        <span class="font-label text-label-md text-light-on-surface">Select Mobile Money Method</span>
+        <div class="grid grid-cols-2 gap-3">
+          <button type="button" onclick="selectPay(&#39;orange&#39;)" id="pay-orange" class="p-3.5 rounded-lg border-2 border-light-primary bg-light-primary-container text-left flex flex-col gap-1">
+            <span class="font-title text-title-md text-light-on-primary-container">Orange Money</span>
+            <span class="font-body text-body-sm text-light-on-primary-container">Instant PIN prompt</span>
+          </button>
+          <button type="button" onclick="selectPay(&#39;africell&#39;)" id="pay-africell" class="p-3.5 rounded-lg border border-light-outline-variant bg-light-surface-container-lowest text-left flex flex-col gap-1">
+            <span class="font-title text-title-md text-light-on-surface">Africell Money</span>
+            <span class="font-body text-body-sm text-light-on-surface-variant">Instant USSD confirm</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Phone Number Input -->
+      <!-- COMPONENT: input-field-text -->
+      <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1.5">
+        <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Mobile Money Number</span>
+        <input type="tel" inputmode="numeric" placeholder="076 412 890" aria-describedby="momo-hint" class="w-full min-h-[48px] px-4 py-3 rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-mono text-mono-md placeholder:text-light-outline focus:border-bright-blue focus:ring-2 focus:ring-light-primary-container focus:outline-none">
+        <span id="momo-hint" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">You will receive a confirmation prompt on your phone.</span>
+      </label>
+
+      <!-- Confirm Button -->
+      <a href="../payment-status/PaymentStatus.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center min-h-12 px-6 py-3 rounded-md bg-light-primary text-light-on-primary shadow-sm hover:bg-light-secondary transition-colors duration-state-change ease-state-change">
+        <span data-design-text-token="label-lg" class="font-label text-label-lg tabular-nums">Confirm &amp; Pay Le 25</span>
+      </a>
+    </main>
+  </div>
+
+  <script>
+    function selectPay(provider) {
+      var isOrange = provider === 'orange';
+      document.getElementById('pay-orange').className = isOrange
+        ? 'p-3.5 rounded-lg border-2 border-light-primary bg-light-primary-container text-left flex flex-col gap-1'
+        : 'p-3.5 rounded-lg border border-light-outline-variant bg-light-surface-container-lowest text-left flex flex-col gap-1';
+      document.getElementById('pay-africell').className = !isOrange
+        ? 'p-3.5 rounded-lg border-2 border-light-primary bg-light-primary-container text-left flex flex-col gap-1'
+        : 'p-3.5 rounded-lg border border-light-outline-variant bg-light-surface-container-lowest text-left flex flex-col gap-1';
+    }
+  </script>
+
+
+</body></html>
